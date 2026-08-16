@@ -1,0 +1,71 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  list-style: none;
+  text-decoration: none;
+}
+header .pai {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+nav ul {
+  display: flex;
+  gap: 40px;
+}
+header {
+  box-shadow: 0 0.1rem 0.5rem #ccc;
+  padding: 10px 4%;
+  position: static;
+  top: 0;
+  z-index: 100;
+}
+body {
+  background-color: beige;
+}
+main {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 90px 0;
+}
+.flex {
+  display: flex;
+  align-items: center;
+  gap: 90px;
+}
+.ima img {
+  width: 300px;
+}
+.txt h4 {
+  font-size: 2rem;
+  color: green;
+  margin-bottom: 2rem;
+}
+.txt h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+img {
+  border-radius: 50%;
+}
+p {
+  margin-bottom: 3rem;
+}
+.txt a {
+  color: white;
+  background-color: green;
+  border-radius: 10px;
+  padding: 10px;
+  cursor: pointer;
+}
+
+a {
+  color: green;
+  font-weight: 500;
+}
